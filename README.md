@@ -12,6 +12,8 @@ The preview demonstrates portrait scoring. The free host may take about a minute
 
 ## Selected projects
 
+- [Face Recognition](https://github.com/matinkafashian/Face-Recognition) · A separate browser-based face-matching application using Flask, InsightFace and FAISS. The gallery is enrolled locally.
+
 - [AI Content Publishing & RAG Customer Support](https://github.com/matinkafashian/agentic-content-platform) · FastAPI platform with content approval, scheduled publishing, and customer support grounded in approved business information.
 - [AI Freelance Proposal Assistant](https://github.com/matinkafashian/karlancer-agent) · Proposal drafting with human review, persisted state, duplicate prevention, and recovery tests.
 - [Bank Marketing Subscription Prediction](https://github.com/matinkafashian/AI-Engineer-ML-Challenge-01) · Imbalanced classification with a baseline, stratified validation, and threshold analysis. Excludes post-call duration from the prediction features.
