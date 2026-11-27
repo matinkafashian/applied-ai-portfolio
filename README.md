@@ -10,8 +10,11 @@ I built a bilingual computer vision application with a React frontend and FastAP
 
 I also built the application features around the model, including Google sign-in, usage quotas, consent-based galleries, and admin controls. The application is deployed with Docker and Caddy on a Linux VPS.
 
-## Additional project
+## Applied AI and machine learning
 
-[Fetal Ultrasound Plane Classification](https://github.com/matinkafashian/-Fetal-Planes-Classification-using-EfficientNetV2-S-PyTorch-) documents a PyTorch experiment that fine-tunes EfficientNetV2-S on a public ultrasound image dataset.
+- [AI Content Publishing & RAG Customer Support](https://github.com/matinkafashian/agentic-content-platform). FastAPI platform with content approval, scheduled delivery and customer support grounded in approved business information. Start with the architecture overview and publishing worker tests.
+- [AI Freelance Proposal Assistant](https://github.com/matinkafashian/karlancer-agent). Proposal drafting with human review, persisted state, duplicate prevention and recovery tests.
+- [Bank Marketing Subscription Prediction](https://github.com/matinkafashian/AI-Engineer-ML-Challenge-01). An imbalanced classification study with a baseline, stratified evaluation and threshold selection. Post-call duration is excluded from the prediction features.
+- [Fetal Ultrasound Plane Classification](https://github.com/matinkafashian/-Fetal-Planes-Classification-using-EfficientNetV2-S-PyTorch-). A PyTorch notebook fine-tuning EfficientNetV2-S on six ultrasound image categories.
 
 [LinkedIn](https://www.linkedin.com/in/matinkafashian/) · Open to fully remote Applied AI and LLM engineering roles.
