@@ -1,20 +1,20 @@
 # Matin Skipper
 
-Applied AI Engineer building LLM applications, retrieval-augmented generation (RAG) workflows, AI agents, and computer vision products.
+Applied AI engineer building computer vision products, retrieval-augmented generation systems, and AI-assisted workflows. I work primarily with Python, FastAPI, PyTorch, and ONNX Runtime.
 
-## Featured project
+## Featured project · Face Beauty Score
 
-### [Face Beauty Score](https://facebeautyscore.com/)
+A bilingual computer vision web application that turns an uploaded portrait into a model score and a landmark-based breakdown. I built the React interface, the FastAPI image pipeline, and the deployment. The backend uses MediaPipe for face detection and runs a pretrained ResNet-50 locally within the server using ONNX Runtime.
 
-I built a bilingual computer vision application with a React frontend and FastAPI backend. The image pipeline uses MediaPipe for face detection and ONNX Runtime to run a pretrained ResNet-50 model, with image-quality checks before inference.
+[Try the live preview](https://face-card-preview.onrender.com/?lang=en) · [Read the technical case study](./face-beauty-score.md)
 
-I also built the application features around the model, including Google sign-in, usage quotas, consent-based galleries, and admin controls. The application is deployed with Docker and Caddy on a Linux VPS.
+The preview demonstrates portrait scoring. The free host may take about a minute to wake after inactivity.
 
-## Applied AI and machine learning
+## Selected projects
 
-- [AI Content Publishing & RAG Customer Support](https://github.com/matinkafashian/agentic-content-platform). FastAPI platform with content approval, scheduled delivery and customer support grounded in approved business information. Start with the architecture overview and publishing worker tests.
-- [AI Freelance Proposal Assistant](https://github.com/matinkafashian/karlancer-agent). Proposal drafting with human review, persisted state, duplicate prevention and recovery tests.
-- [Bank Marketing Subscription Prediction](https://github.com/matinkafashian/AI-Engineer-ML-Challenge-01). An imbalanced classification study with a baseline, stratified evaluation and threshold selection. Post-call duration is excluded from the prediction features.
-- [Fetal Ultrasound Plane Classification](https://github.com/matinkafashian/-Fetal-Planes-Classification-using-EfficientNetV2-S-PyTorch-). A PyTorch notebook fine-tuning EfficientNetV2-S on six ultrasound image categories.
+- [AI Content Publishing & RAG Customer Support](https://github.com/matinkafashian/agentic-content-platform) · FastAPI platform with content approval, scheduled publishing, and customer support grounded in approved business information.
+- [AI Freelance Proposal Assistant](https://github.com/matinkafashian/karlancer-agent) · Proposal drafting with human review, persisted state, duplicate prevention, and recovery tests.
+- [Bank Marketing Subscription Prediction](https://github.com/matinkafashian/AI-Engineer-ML-Challenge-01) · Imbalanced classification with a baseline, stratified validation, and threshold analysis. Excludes post-call duration from the prediction features.
+- [Fetal Ultrasound Plane Classification](https://github.com/matinkafashian/-Fetal-Planes-Classification-using-EfficientNetV2-S-PyTorch-) · PyTorch notebook fine-tuning EfficientNetV2-S to classify six ultrasound image categories.
 
 [LinkedIn](https://www.linkedin.com/in/matinkafashian/) · Open to fully remote Applied AI and LLM engineering roles.
