@@ -1,8 +1,16 @@
-# Matin Skipper
+# Matin Kafashian
 
-Applied AI engineer building computer vision products, retrieval-augmented generation systems, and AI-assisted workflows. I work primarily with Python, FastAPI, PyTorch, and ONNX Runtime.
+AI Engineer building tools for publishers, teams working with documents, and people working with images and video.
 
-## Featured project · Face Beauty Score
+[Explore my portfolio](https://matinkafashian.com/) | [Resume](./Matin_Kafashian_Resume.pdf) | [LinkedIn](https://www.linkedin.com/in/matinkafashian/)
+
+## Selected work
+
+- [Applied AI, agents and RAG](https://matinkafashian.com/applied-ai) - A publishing platform with human approval, a bilingual knowledge assistant and a proposal workflow for freelancers.
+- [Computer vision](https://matinkafashian.com/computer-vision) - Local face matching, ultrasound image classification, vehicle tracking, real-time masking and OCR.
+- [Machine learning](https://matinkafashian.com/machine-learning) - Comparing classifiers and turning flood hazard predictions into georeferenced maps.
+
+## Web application · Face Beauty Score
 
 A bilingual computer vision web application that turns an uploaded portrait into a model score and a landmark-based breakdown. I built the React interface, the FastAPI image pipeline, and the deployment. The backend uses MediaPipe for face detection and runs a pretrained ResNet-50 locally within the server using ONNX Runtime.
 
@@ -19,4 +27,5 @@ The preview demonstrates portrait scoring. The free host may take about a minute
 - [Bank Marketing Subscription Prediction](https://github.com/matinkafashian/AI-Engineer-ML-Challenge-01) · Imbalanced classification with a baseline, stratified validation, and threshold analysis. Excludes post-call duration from the prediction features.
 - [Fetal Ultrasound Plane Classification](https://github.com/matinkafashian/-Fetal-Planes-Classification-using-EfficientNetV2-S-PyTorch-) · PyTorch notebook fine-tuning EfficientNetV2-S to classify six ultrasound image categories.
 
-[LinkedIn](https://www.linkedin.com/in/matinkafashian/) · Open to fully remote Applied AI and LLM engineering roles.
+[LinkedIn](https://www.linkedin.com/in/matinkafashian/) · Open to remote work and relocation in Europe.
+
